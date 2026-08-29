@@ -1,30 +1,30 @@
--Prestige
--Boosters
--Generators
--Time
--Enhance
--Space
--Super Boosters
--Super Generators
--Hindrance
--Quirks
--Solarity
--Subspace
--Magic
--Balance
--Phantom Souls
--Energy
--Neurons
--Super Points
--Nebula
--Hyperspace
--Imperium
--Robots
--Ideas
--Mastery
--Gears
--Machines
--AI
--Civilization
--Singularity
--??? (Others revealed in v1.0!)
+- Prestige
+- Boosters
+- Generators
+- Time
+- Enhance
+- Space
+- Super Boosters
+- Super Generators
+- Hindrance
+- Quirks
+- Solarity
+- Subspace
+- Magic
+- Balance
+- Phantom Souls
+- Energy
+- Neurons
+- Super Points
+- Life
+- Hyperspace
+- Imperium
+- Robots
+- Ideas
+- Mastery
+- Gears
+- Machines
+- AI
+- Civilization
+- Singularity
+- ??? (Others revealed in v1.0!)
